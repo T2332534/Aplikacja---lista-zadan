@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Todo App</string>
+    <string name="login">Logowanie</string>
+    <string name="register">Rejestracja</string>
+    <string name="email">Email</string>
+    <string name="password">Hasło</string>
+    <string name="confirm_password">Potwierdź hasło</string>
+    <string name="login_button">Zaloguj</string>
+    <string name="register_button">Zarejestruj</string>
+    <string name="no_account">Nie masz konta? Zarejestruj się</string>
+    <string name="have_account">Masz już konto? Zaloguj się</string>
+    <string name="welcome">Witaj!</string>
+    <string name="logout">Wyloguj</string>
+    <string name="add_task">Dodaj</string>
+    <string name="new_task">Nowe zadanie...</string>
+    <string name="no_tasks">Brak zadań. Dodaj swoje pierwsze zadanie!</string>
+    <string name="loading_tasks">Ładowanie zadań...</string>
+    <string name="task_added">Dodano zadanie</string>
+    <string name="task_deleted">Usunięto zadanie</string>
+    <string name="task_updated">Zaktualizowano zadanie</string>
+    <string name="error_connection">Błąd połączenia</string>
+    <string name="error_server">Błąd serwera</string>
+    <string name="error_loading_tasks">Błąd ładowania zadań</string>
+    <string name="error_adding_task">Błąd dodawania zadania</string>
+    <string name="error_deleting_task">Błąd usuwania zadania</string>
+    <string name="error_empty_fields">Wypełnij wszystkie pola</string>
+    <string name="error_passwords_not_match">Hasła nie są identyczne</string>
+    <string name="error_password_length">Hasło musi mieć co najmniej 3 znaki</string>
+</resources>
